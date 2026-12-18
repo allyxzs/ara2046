@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "name": "Triage Assistant",
+      "benefit": 86,
+      "harm": 38,
+      "fairness": 74,
+      "transparency": 81
+    },
+    {
+      "name": "Care Companion",
+      "benefit": 79,
+      "harm": 29,
+      "fairness": 88,
+      "transparency": 69
+    },
+    {
+      "name": "Security Patrol",
+      "benefit": 63,
+      "harm": 57,
+      "fairness": 52,
+      "transparency": 44
+    }
+  ]
+}
